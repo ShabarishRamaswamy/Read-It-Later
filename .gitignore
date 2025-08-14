@@ -31,9 +31,27 @@ yarn-error.*
 *.pem
 
 # local env files
-.env*.local
+.env
+.env.local
+.env.*.local
 
 # typescript
 *.tsbuildinfo
 
 app-example
+
+
+# iOS build & workspace
+ios/DerivedData/
+ios/build/
+ios/*.xcworkspace/
+ios/*.xcodeproj/project.xcworkspace/
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcodeproj/xcshareddata/
+ios/Pods/
+ios/Podfile.lock
+ios/Podfile.properties.json
+ios/ReadItLater.xcworkspace/
+
+# Secrets / environment
+ios/.xcode.env
